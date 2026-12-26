@@ -1,0 +1,20 @@
+# Hasil kompilasi Code::Blocks
+bin/
+obj/
+*.exe
+*.o
+
+# File lokal Code::Blocks
+*.layout
+*.depend
+
+# Python
+__pycache__/
+
+# Output studi kasus dan arsip kiriman
+hasil_studi_kasus.csv
+*.zip
+
+# File sistem Windows
+Thumbs.db
+desktop.ini
